@@ -1,0 +1,31 @@
+===== RAPPORT SYSTÈME =====
+Date : jeu. 13 nov. 2025 14:55:42 CET
+
+--- Utilisation CPU ---
+top - 14:55:42 up 49 min,  2 users,  load average: 0,24, 0,07, 0,11
+Tâches: 320 total,   1 en cours, 319 en veille,   0 arrêté,   0 zombie
+%Cpu(s):  4,3 ut,  8,7 sy,  0,0 ni, 87,0 id,  0,0 wa,  0,0 hi,  0,0 si,  0,0 st 
+MiB Mem :   3867,6 total,    364,9 libr,   2032,3 util,   1594,3 tamp/cache     
+MiB Éch:   3867,0 total,   3866,5 libr,      0,5 util.   1835,3 dispo Mem 
+
+--- Espace disque ---
+Sys. de fichiers Taille Utilisé Dispo Uti% Monté sur
+tmpfs              387M    2,2M  385M   1% /run
+/dev/sda2           40G    9,3G   28G  25% /
+tmpfs              1,9G       0  1,9G   0% /dev/shm
+tmpfs              5,0M    8,0K  5,0M   1% /run/lock
+tmpfs              387M    152K  387M   1% /run/user/1000
+/dev/sr0            96M     96M     0 100% /media/firas/CDROM
+
+--- Mémoire ---
+               total       utilisé      libre     partagé tamp/cache   disponible
+Mem:           3,8Gi       2,0Gi       364Mi        57Mi       1,6Gi       1,8Gi
+Échange:       3,8Gi       508Ki       3,8Gi
+
+--- Derniers utilisateurs connectés ---
+firas    pts/3        192.168.10.1     Thu Nov 13 14:28   still logged in
+firas    tty2         tty2             Thu Nov 13 14:06   still logged in
+firas    seat0        login screen     Thu Nov 13 14:06   still logged in
+reboot   system boot  6.14.0-35-generi Thu Nov 13 14:05   still running
+
+wtmp commence Thu Nov 13 14:05:53 2025
